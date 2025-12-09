@@ -1,0 +1,198 @@
+Time slot   0
+ld_routine
+Time slot   1
+	Loaded a process at input/proc/p0s, PID: 1 PRIO: 130
+	CPU 0: Dispatched process  1
+Time slot   2
+	Loaded a process at input/proc/s3, PID: 2 PRIO: 39
+liballoc:174
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+	CPU 3: Dispatched process  2
+Time slot   3
+	CPU 0: Put process  1 to run queue
+	CPU 0: Dispatched process  1
+liballoc:174
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+Time slot   4
+	CPU 3: Put process  2 to run queue
+	CPU 3: Dispatched process  2
+libfree:199
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+	Loaded a process at input/proc/m1s, PID: 3 PRIO: 15
+Time slot   5
+	CPU 2: Dispatched process  3
+	CPU 0: Put process  1 to run queue
+	CPU 0: Dispatched process  1
+liballoc:174
+print_pgtbl:
+ PDG=710f00000bb0 P4g=710f00001bc0 PUD=710f00002bd0 PMD=710f00003be0
+liballoc:174
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+Time slot   6
+liballoc:174
+print_pgtbl:
+ PDG=710f00000bb0 P4g=710f00001bc0 PUD=710f00002bd0 PMD=710f00003be0
+	Loaded a process at input/proc/s2, PID: 4 PRIO: 120
+	CPU 3: Put process  2 to run queue
+	CPU 3: Dispatched process  2
+libwrite:417
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+Time slot   7
+	CPU 2: Put process  3 to run queue
+	CPU 2: Dispatched process  4
+	CPU 0: Put process  1 to run queue
+	CPU 0: Dispatched process  1
+libread:366
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+	CPU 1: Dispatched process  3
+libfree:199
+print_pgtbl:
+ PDG=710f00000bb0 P4g=710f00001bc0 PUD=710f00002bd0 PMD=710f00003be0
+	Loaded a process at input/proc/m0s, PID: 5 PRIO: 120
+Time slot   8
+liballoc:174
+print_pgtbl:
+ PDG=710f00000bb0 P4g=710f00001bc0 PUD=710f00002bd0 PMD=710f00003be0
+libwrite:417
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+	CPU 3: Put process  2 to run queue
+	CPU 3: Dispatched process  2
+Time slot   9
+	CPU 2: Put process  4 to run queue
+	CPU 2: Dispatched process  5
+liballoc:174
+print_pgtbl:
+ PDG=710f00004e10 P4g=710f00005e20 PUD=710f00006e30 PMD=710f00007e40
+	CPU 0: Put process  1 to run queue
+	CPU 0: Dispatched process  4
+	Loaded a process at input/proc/p1s, PID: 6 PRIO: 15
+	CPU 1: Put process  3 to run queue
+	CPU 1: Dispatched process  1
+libread:366
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+Time slot  10
+libwrite:417
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+liballoc:174
+print_pgtbl:
+ PDG=710f00004e10 P4g=710f00005e20 PUD=710f00006e30 PMD=710f00007e40
+	CPU 3: Put process  2 to run queue
+	CPU 3: Dispatched process  3
+libfree:199
+print_pgtbl:
+ PDG=710f00000bb0 P4g=710f00001bc0 PUD=710f00002bd0 PMD=710f00003be0
+Time slot  11
+libfree:199
+print_pgtbl:
+ PDG=710f00000bb0 P4g=710f00001bc0 PUD=710f00002bd0 PMD=710f00003be0
+	CPU 2: Put process  5 to run queue
+	CPU 2: Dispatched process  6
+	CPU 1: Put process  1 to run queue
+	CPU 1: Dispatched process  2
+	CPU 0: Put process  4 to run queue
+	CPU 0: Dispatched process  5
+libfree:199
+print_pgtbl:
+ PDG=710f00004e10 P4g=710f00005e20 PUD=710f00006e30 PMD=710f00007e40
+	Loaded a process at input/proc/s0, PID: 7 PRIO: 38
+Time slot  12
+	CPU 3: Processed  3 has finished
+	CPU 3: Dispatched process  4
+liballoc:174
+print_pgtbl:
+ PDG=710f00004e10 P4g=710f00005e20 PUD=710f00006e30 PMD=710f00007e40
+Time slot  13
+	CPU 2: Put process  6 to run queue
+	CPU 2: Dispatched process  1
+libread:366
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+	CPU 1: Put process  2 to run queue
+	CPU 1: Dispatched process  6
+	CPU 0: Put process  5 to run queue
+	CPU 0: Dispatched process  7
+Time slot  14
+	CPU 3: Put process  4 to run queue
+	CPU 3: Dispatched process  2
+Time slot  15
+	CPU 2: Put process  1 to run queue
+	CPU 1: Put process  6 to run queue
+	CPU 3: Processed  2 has finished
+	CPU 2: Dispatched process  5
+	CPU 1: Dispatched process  1
+libfree:199
+print_pgtbl:
+ PDG=710efc000bb0 P4g=710efc001bc0 PUD=710efc002bd0 PMD=710efc003be0
+libwrite:417
+print_pgtbl:
+ PDG=710f00004e10 P4g=710f00005e20 PUD=710f00006e30 PMD=710f00007e40
+	CPU 0: Put process  7 to run queue
+	CPU 0: Dispatched process  6
+	CPU 3: Dispatched process  4
+Time slot  16
+libwrite:417
+print_pgtbl:
+ PDG=710f00004e10 P4g=710f00005e20 PUD=710f00006e30 PMD=710f00007e40
+	Loaded a process at input/proc/s1, PID: 8 PRIO: 0
+Time slot  17
+	CPU 3: Put process  4 to run queue
+	CPU 3: Dispatched process  7
+	CPU 2: Processed  5 has finished
+	CPU 2: Dispatched process  4
+	CPU 1: Processed  1 has finished
+	CPU 1: Dispatched process  8
+	CPU 0: Put process  6 to run queue
+	CPU 0: Dispatched process  6
+Time slot  18
+Time slot  19
+	CPU 3: Put process  7 to run queue
+	CPU 3: Dispatched process  7
+	CPU 2: Put process  4 to run queue
+	CPU 2: Dispatched process  4
+	CPU 1: Put process  8 to run queue
+	CPU 0: Put process  6 to run queue
+	CPU 1: Dispatched process  8
+	CPU 0: Dispatched process  6
+Time slot  20
+Time slot  21
+	CPU 2: Processed  4 has finished
+	CPU 2 stopped
+	CPU 1: Put process  8 to run queue
+	CPU 1: Dispatched process  8
+	CPU 3: Put process  7 to run queue
+	CPU 3: Dispatched process  7
+	CPU 0: Processed  6 has finished
+	CPU 0 stopped
+Time slot  22
+Time slot  23
+	CPU 3: Put process  7 to run queue
+	CPU 3: Dispatched process  7
+	CPU 1: Put process  8 to run queue
+	CPU 1: Dispatched process  8
+Time slot  24
+	CPU 1: Processed  8 has finished
+	CPU 1 stopped
+Time slot  25
+	CPU 3: Put process  7 to run queue
+	CPU 3: Dispatched process  7
+Time slot  26
+Time slot  27
+	CPU 3: Put process  7 to run queue
+	CPU 3: Dispatched process  7
+Time slot  28
+Time slot  29
+	CPU 3: Put process  7 to run queue
+	CPU 3: Dispatched process  7
+Time slot  30
+	CPU 3: Processed  7 has finished
+	CPU 3 stopped
+Time slot  31
